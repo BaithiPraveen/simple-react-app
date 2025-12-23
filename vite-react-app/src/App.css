@@ -1,0 +1,75 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen,
+    Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  color: white;
+}
+
+a:hover {
+  color: lightgray;
+  text-decoration: underline;
+}
+
+.header {
+  background-color: rgb(57, 55, 55);
+  text-align: center;
+  padding: 20px;
+  color: white;
+}
+
+.header nav a {
+  margin: 0 10px;
+  color: white;
+}
+
+.about {
+  padding: 20px;
+  background-color: rgb(240, 240, 240);
+  border-radius: 8px;
+  text-align: center;
+}
+
+.about h2,
+.projects h2,
+.contact h2 {
+  margin-bottom: 20px;
+}
+
+.projects {
+  padding: 50px;
+  text-align: center;
+}
+
+.project-list .project-item {
+  margin-bottom: 30px;
+}
+
+.project-list .project-item h3 {
+  margin-bottom: 30px;
+}
+
+.project-list .project-item a {
+  color: blue;
+}
+
+.contact {
+  padding: 50px;
+  background-color: rgb(240, 240, 240);
+  text-align: center;
+}
+
+.contact a{
+  color: blue;
+}
+
+.footer {
+  background-color: rgb(57, 55, 55);
+  text-align: center;
+  padding: 20px;
+  color: white;
+}
