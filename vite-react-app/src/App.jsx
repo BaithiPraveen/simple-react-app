@@ -1,27 +1,23 @@
 import "./App.css";
-import Header from "./components/Header";
-import About from "./components/About";
-import Contact from "./components/Contact";
-import Footer from "./components/Footer";
-import Projects from "./components/Projects";
+import ProfileCard from "./ProfileCard";
 
 function App() {
   return (
     <div className="App">
-      {/*  Header Section */}
-      <Header />
-
-      {/* About Section */}
-      <About />
-
-      {/* Projects Section */}
-      <Projects />
-
-      {/* Contact Section */}
-      <Contact />
-
-      {/* Footer Section */}
-      <Footer />
+      <ProfileCard
+        name="Praveen Baithi"
+        profession="Software Engineer"
+        location="Hyderabad, India"
+        age={26}
+        flag={true}
+      />
+      <ProfileCard
+        name="Baithi Praveen"
+        profession="Software Engineer"
+        location="GOA, India"
+        age="28"
+        flag={false}
+      />
     </div>
   );
 }
